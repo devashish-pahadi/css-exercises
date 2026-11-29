@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd_element {
+    font-family: Verdana, "Dejavu Sans", sans-serif;
+    background-color: lightpink;
+}
+
+#ID1 {
+    color: blue;
+    font-size: 36px;
+
+}
+
+.size_24 {
+    font-size: 24px;
+}
+
+#ID2 {
+    background-color: lightgreen;
+    font-size: 24;
+}

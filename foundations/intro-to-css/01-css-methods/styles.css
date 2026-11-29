@@ -1,0 +1,7 @@
+div {
+    color: rgb(255, 255, 255);
+    background-color: red;
+    font-size: 32px;
+    font-width: 700px; /*Bold text width*/
+    text-align: center;
+}
